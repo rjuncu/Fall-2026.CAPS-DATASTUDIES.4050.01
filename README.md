@@ -45,12 +45,22 @@ Brannon AR, Vakiani E, Sylvester BE, Scott SN, McDermott G, Shah RH, Kania K, Vi
 
 ### **ClonEvol Analysis**
 ```ClonEvol_script.R```
-> Script for sorting clusters into bootstrapped trees
+> Script for sorting clusters into bootstrapped trees using the ClonEvol function infer.models()
 
 ```ClonEvol_visualizer.R```
-> Script for using Jellyfisher to plot trees
+> Script for using Jellyfisher to plot consensus trees 
 
 ```full_project_analysis.R```
-> Script for labeling clusters with MSigDB annotations, creating kinetic band plots, and evaluating tree probabilities. 
+> Script for labeling clusters with MSigDB annotations, creating kinetic band plots, and evaluating tree probabilities. Note that plots were taken directly from this script instead of saving as images in a separate directory. 
 
-![](https://github.com/rjuncu/Fall-2026.CAPS-DATASTUDIES.4050.01/blob/da204495b4d95d9585cbe23b2cf751ae50b4ba1c/SciClone%20Analysis/sciclone_results/plots/sciclone_animation.gif)
+```./clonevol_results/objects/```
+> This folder contains .rds files for each patient with ClonEvol output stored within them
+
+```./clonevol_results/tables/```
+> This folder contains three tables of segmented ClonEvol output data. This information describes the run success, genes, and cluster proportions of the output data. 
+
+```./jellyfisher_results/plots/```
+> This folder contains individual consensus trees from 22 patients' ClonEvol output files
+
+```./jellyfisher_results/tables/```
+> This folder contains the genes from each cluster, which are then used as the legend for Jellyfisher plots. The other two files in the parent directory are a gif of all the consensus trees and a run summary of Jellyfisher. 
